@@ -1,0 +1,72 @@
+[
+    {
+        "id": "chartT",
+        "type": "ui_chart",
+        "z": "tab_one",
+        "name": "Temperature per Node",
+        "group": "g_trend",
+        "order": 1,
+        "width": 24,
+        "height": 7,
+        "label": "Temperature per Node (°C)",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Waiting…",
+        "dot": true,
+        "ymin": "0",
+        "ymax": "60",
+        "removeOlder": "12",
+        "removeOlderPoints": "200",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#00bcd4",
+            "#ff9800",
+            "#4caf50",
+            "#e91e63",
+            "#9c27b0",
+            "#795548",
+            "#3f51b5",
+            "#009688",
+            "#000000"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1160,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "g_trend",
+        "type": "ui_group",
+        "name": "Live Trends",
+        "tab": "ui_tab_one",
+        "order": 3,
+        "disp": true,
+        "width": 24,
+        "collapse": false
+    },
+    {
+        "id": "ui_tab_one",
+        "type": "ui_tab",
+        "name": "THERMAL NOC",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "10cd81b6a1d34f6d",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
